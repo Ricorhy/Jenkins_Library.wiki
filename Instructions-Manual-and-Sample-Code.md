@@ -2,7 +2,6 @@
 
 * Global Pipeline Libraries exists only in the newer versions of Jenkins (ADOP Jenkins not updated)
 * Go to Jenkins Home Page and select Manage Jenkins > Configure System > Global Pipeline Libraries
-![](https://1drv.ms/u/s!AneLEKFPW0cYgyFnyyjaSgnvB5zj?e=9y2dcz)
 * Use methods in pipeline syntax as shown from sample below
 
 **Note: Make sure method calls are within stages**
